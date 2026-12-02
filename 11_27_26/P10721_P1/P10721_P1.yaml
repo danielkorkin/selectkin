@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: P
+      sequence: 10..18
+  - file:
+      path: 8pq9.cif
+      include:
+        - chain:
+            id: A
+            res_index: 37..324
+      binding_types:
+        - chain:
+            id: A
+            binding: 48,56,74,76,107,123..127,129,192,202..204

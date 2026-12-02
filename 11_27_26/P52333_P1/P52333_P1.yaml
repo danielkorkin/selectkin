@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: P
+      sequence: 10..18
+  - file:
+      path: 7c3n.cif
+      include:
+        - chain:
+            id: A
+            res_index: 8..293
+      binding_types:
+        - chain:
+            id: A
+            binding: 19..22,25..27,44,46,75,93..96,144..145,147,157..158

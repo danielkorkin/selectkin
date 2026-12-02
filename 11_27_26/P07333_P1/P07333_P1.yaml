@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: P
+      sequence: 10..18
+  - file:
+      path: 2i1m.cif
+      include:
+        - chain:
+            id: A
+            res_index: 43..326
+      binding_types:
+        - chain:
+            id: A
+            binding: 54,62,80,82,113,129..133,135,196,207..208,211

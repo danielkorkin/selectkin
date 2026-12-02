@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: P
+      sequence: 10..18
+  - file:
+      path: 7sj3.cif
+      include:
+        - chain:
+            id: A
+            res_index: 1..295
+      binding_types:
+        - chain:
+            id: A
+            binding: 12,17,20,33,35,56,72,93..94,96..99,144..145,147,158

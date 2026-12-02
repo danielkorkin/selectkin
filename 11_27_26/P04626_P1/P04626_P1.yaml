@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: P
+      sequence: 10..18
+  - file:
+      path: 8vb5.cif
+      include:
+        - chain:
+            id: A
+            res_index: 14..293
+      binding_types:
+        - chain:
+            id: A
+            binding: 25..27,33,50,52,86..88,99,101..104,107..108,152,155,165..167

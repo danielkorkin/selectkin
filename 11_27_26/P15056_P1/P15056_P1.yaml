@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: P
+      sequence: 10..18
+  - file:
+      path: 1uwj.cif
+      include:
+        - chain:
+            id: A
+            res_index: 5..275
+      binding_types:
+        - chain:
+            id: A
+            binding: 16,24,34,36,58,67,80,82..85,136,146..148

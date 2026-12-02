@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: P
+      sequence: 10..18
+  - file:
+      path: 2esm.cif
+      include:
+        - chain:
+            id: B
+            res_index: 71..368
+      binding_types:
+        - chain:
+            id: B
+            binding: 82..83,90,103,153..156,202..203,205,215..216,368

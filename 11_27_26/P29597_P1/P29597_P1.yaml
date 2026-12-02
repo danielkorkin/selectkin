@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: P
+      sequence: 10..18
+  - file:
+      path: 3lxn.cif
+      include:
+        - chain:
+            id: A
+            res_index: 28..314
+      binding_types:
+        - chain:
+            id: A
+            binding: 39..42,45..47,64,66,96,114..118,120,163..164,166,176..177

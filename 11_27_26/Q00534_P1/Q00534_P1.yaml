@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: P
+      sequence: 10..18
+  - file:
+      path: 2euf.cif
+      include:
+        - chain:
+            id: B
+            res_index: 10..305
+      binding_types:
+        - chain:
+            id: B
+            binding: 19..20,27,41,43,77,98..102,104,107,149..150,152,162..163

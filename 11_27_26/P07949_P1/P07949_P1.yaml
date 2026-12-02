@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: P
+      sequence: 10..18
+  - file:
+      path: 2ivu.cif
+      include:
+        - chain:
+            id: A
+            res_index: 20..313
+      binding_types:
+        - chain:
+            id: A
+            binding: 31..32,39,57,59,105..108,111..112,182

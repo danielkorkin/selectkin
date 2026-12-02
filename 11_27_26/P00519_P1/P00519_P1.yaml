@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: P
+      sequence: 10..18
+  - file:
+      path: 2gqg.cif
+      include:
+        - chain:
+            id: A
+            res_index: 15..276
+      binding_types:
+        - chain:
+            id: A
+            binding: 26,31,34,47,49,64,68,77,91,93..97,99,148,158..160

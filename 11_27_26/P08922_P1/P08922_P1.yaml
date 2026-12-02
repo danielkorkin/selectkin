@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: P
+      sequence: 10..18
+  - file:
+      path: 3zbf.cif
+      include:
+        - chain:
+            id: A
+            res_index: 30..317
+      binding_types:
+        - chain:
+            id: A
+            binding: 41,49,68,100,116..119,122..123,173..174,176,191..192

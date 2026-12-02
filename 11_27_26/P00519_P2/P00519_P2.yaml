@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: P
+      sequence: 10..18
+  - file:
+      path: 5mo4.cif
+      include:
+        - chain:
+            id: A
+            res_index: 217..486
+      binding_types:
+        - chain:
+            id: A
+            binding: 317,320..321,324,413,442..443,445,448,482,486

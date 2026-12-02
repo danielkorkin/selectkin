@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: P
+      sequence: 10..18
+  - file:
+      path: 4g5j.cif
+      include:
+        - chain:
+            id: A
+            res_index: 15..297
+      binding_types:
+        - chain:
+            id: A
+            binding: 115..116,293..297

@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: P
+      sequence: 10..18
+  - file:
+      path: 4r1v.cif
+      include:
+        - chain:
+            id: A
+            res_index: 19..291
+      binding_types:
+        - chain:
+            id: A
+            binding: 30,38,54,86,103..107,109,154,157,167..168,172,176

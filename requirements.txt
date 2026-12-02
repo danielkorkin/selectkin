@@ -1,0 +1,6 @@
+httpx 
+polars
+mygene
+rcsb-api
+biopython
+numpy

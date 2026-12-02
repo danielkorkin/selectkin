@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: P
+      sequence: 10..18
+  - file:
+      path: 3eyg.cif
+      include:
+        - chain:
+            id: A
+            res_index: 6..290
+      binding_types:
+        - chain:
+            id: A
+            binding: 17..20,23..25,42,44,74,92..95,99,102,143..144,146,156..157

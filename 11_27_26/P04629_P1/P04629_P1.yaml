@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: P
+      sequence: 10..18
+  - file:
+      path: 7vko.cif
+      include:
+        - chain:
+            id: A
+            res_index: 35..316
+      binding_types:
+        - chain:
+            id: A
+            binding: 46..48,54,72,74,119..122,125..126,184..187,197..198

@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: P
+      sequence: 10..18
+  - file:
+      path: 5p9i.cif
+      include:
+        - chain:
+            id: A
+            res_index: 17..279
+      binding_types:
+        - chain:
+            id: A
+            binding: 28..29,36,48,50,69,78,92,94..97,100..101,104,148,158..160,162

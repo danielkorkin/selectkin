@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: P
+      sequence: 10..18
+  - file:
+      path: 8bxh.cif
+      include:
+        - chain:
+            id: A
+            res_index: 28..313
+      binding_types:
+        - chain:
+            id: A
+            binding: 39..42,45,47,64,66,95,113..116,119,164..165,167,177..178

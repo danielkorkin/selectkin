@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: R
+      sequence: 10..18
+  - file:
+      path: 8jmz.cif
+      include:
+        - chain:
+            id: A
+            res_index: 18..310
+      binding_types:
+        - chain:
+            id: A
+            binding: 29..30,37,57,59,76,80,90,106..110,112,175,185..187

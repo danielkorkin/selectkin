@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: P
+      sequence: 10..18
+  - file:
+      path: 3eqg.cif
+      include:
+        - chain:
+            id: A
+            res_index: 30..333
+      binding_types:
+        - chain:
+            id: A
+            binding: 64,82,85,94,108,110,175..179,182..183,186

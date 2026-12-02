@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: Z
+      sequence: 10..18
+  - file:
+      path: 8w3d.cif
+      include:
+        - chain:
+            id: C
+            res_index: 32..322
+      binding_types:
+        - chain:
+            id: C
+            binding: 43..44,46..47,51,71,73,120..123,127,186..187,189,200
