@@ -256,3 +256,7 @@ af3_weights/
 # Local BoltzGen download folders (see scripts/download_results.sh)
 boltzgen_results/
 .DS_Store
+
+# Extracted contact maps (kept as tarballs)
+DMFF-DTA/target_contact_map_davis/
+DMFF-DTA/target_contact_map_kiba/

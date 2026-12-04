@@ -19,6 +19,7 @@
 *.pdb     filter=lfs diff=lfs merge=lfs -text
 *.bcif    filter=lfs diff=lfs merge=lfs -text
 *.npz     filter=lfs diff=lfs merge=lfs -text
+*.npy     filter=lfs diff=lfs merge=lfs -text
 *.pkl     filter=lfs diff=lfs merge=lfs -text
 *.pt      filter=lfs diff=lfs merge=lfs -text
 *.ckpt    filter=lfs diff=lfs merge=lfs -text
