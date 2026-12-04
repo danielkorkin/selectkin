@@ -255,3 +255,4 @@ af3_weights/
 
 # Local BoltzGen download folders (see scripts/download_results.sh)
 boltzgen_results/
+.DS_Store
