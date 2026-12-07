@@ -35,15 +35,16 @@ python main.py
 ```
 
 ## Requirements
-- networkx==3.1
-- numpy==1.24.3
-- pandas==1.5.3
-- rdkit==2022.03.2
-- scikit_learn==1.3.0
-- scipy==1.10.1
-- torch==1.12.1
-- torch_geometric==2.3.1
-- tqdm==4.65.0
+Python 3.14
+- networkx==3.7
+- numpy==2.5.5
+- pandas==3.1.2
+- rdkit==2026.9.3
+- scikit_learn==1.9.1
+- scipy==1.18.1
+- torch==2.15.0
+- torch_geometric==2.8.1
+- tqdm==4.70.1
 
 ## Citation
 If you find this work useful in your research, please consider citing:
