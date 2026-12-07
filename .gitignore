@@ -260,3 +260,10 @@ boltzgen_results/
 # Extracted contact maps (kept as tarballs)
 DMFF-DTA/target_contact_map_davis/
 DMFF-DTA/target_contact_map_kiba/
+DMFF-DTA/BindingDB_All_NOB.tsv
+
+# BindingDB things
+DMFF-DTA/alphafold_pdbs
+DMFF-DTA/BindingDB_All_NOB_202612_tsv.zip
+DMFF-DTA/bindingdb_processed.csv
+DMFF-DTA/target_contact_map_bindingdb
