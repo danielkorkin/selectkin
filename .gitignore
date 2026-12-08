@@ -267,3 +267,6 @@ DMFF-DTA/alphafold_pdbs
 DMFF-DTA/BindingDB_All_NOB_202612_tsv.zip
 DMFF-DTA/bindingdb_processed.csv
 DMFF-DTA/target_contact_map_bindingdb
+
+# DMFF-DTA index cache (rebuilt automatically, ~1.3 GB for BindingDB)
+DMFF-DTA/cache/
